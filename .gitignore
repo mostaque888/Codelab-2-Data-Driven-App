@@ -1,0 +1,19 @@
+# Protect API key
+api_key.txt
+
+# Visual Studio temporary files
+.vs/
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.exp
+
+# Compiled application
+*.exe
+
+# Windows system files
+Thumbs.db
+Desktop.ini
